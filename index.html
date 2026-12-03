@@ -282,6 +282,19 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
   }
   header .nav-links.open a{padding:10px 12px !important}
 }
+
+/* Développement visuel de notre démarche en quatre étapes */
+.approach-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.approach-item{position:relative;min-height:260px;padding:25px 26px 24px 30px;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:rgba(255,255,255,.045);transition:transform .25s,border-color .25s,background .25s}
+.approach-item:hover{transform:translateY(-4px);border-color:rgba(240,213,141,.55);background:rgba(255,255,255,.075)}
+.approach-item>b{font-size:30px;line-height:1;color:var(--gold2);margin-bottom:17px}
+.approach-item h3{font-size:18px;margin-bottom:10px}
+.approach-item p{font-size:13px;line-height:1.75;color:#c7d1df;margin-bottom:15px}
+.approach-item ul{list-style:none;display:grid;gap:8px}
+.approach-item li{position:relative;padding-left:17px;color:#e1e7ef;font-size:12px;line-height:1.55}
+.approach-item li:before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+@media(max-width:700px){.approach-grid{grid-template-columns:1fr}.approach-item{min-height:0;padding:23px 21px}}
+
 </style></head><body>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
@@ -346,10 +359,10 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
       <div class="container reveal">
         <div class="section-head"><div class="section-kicker">Notre méthode</div><h2>La sécurité exige méthode, présence et responsabilité.</h2><p>Nous privilégions une démarche structurée afin de proposer des dispositifs cohérents et compréhensibles pour chaque client.</p></div>
         <div class="approach-grid">
-          <div class="approach-item"><b>01</b><h3>Écouter & comprendre</h3><p>Identifier vos attentes, vos contraintes et les caractéristiques du site.</p></div>
-          <div class="approach-item"><b>02</b><h3>Évaluer les risques</h3><p>Repérer les points sensibles et définir les priorités de prévention.</p></div>
-          <div class="approach-item"><b>03</b><h3>Mettre en œuvre</h3><p>Déployer une organisation adaptée et des consignes claires.</p></div>
-          <div class="approach-item"><b>04</b><h3>Suivre & améliorer</h3><p>Assurer le suivi des prestations et ajuster le dispositif si nécessaire.</p></div>
+          <article class="approach-item"><b>01</b><h3>Écouter & comprendre</h3><p>Chaque mission commence par un échange approfondi avec vous afin de cerner précisément votre besoin et vos objectifs.</p><ul><li>Recueillir vos attentes et vos exigences</li><li>Comprendre l'activité et les contraintes du site</li><li>Identifier les horaires, les accès et les zones à surveiller</li></ul></article>
+          <article class="approach-item"><b>02</b><h3>Évaluer les risques</h3><p>Nous examinons l'environnement concerné pour repérer les vulnérabilités et anticiper les situations susceptibles de perturber votre activité.</p><ul><li>Repérer les accès sensibles et les zones exposées</li><li>Analyser les risques liés aux personnes et aux biens</li><li>Hiérarchiser les priorités de prévention</li></ul></article>
+          <article class="approach-item"><b>03</b><h3>Mettre en œuvre</h3><p>Sur la base de cette analyse, nous organisons une réponse adaptée à vos besoins et veillons à ce que chaque intervenant connaisse clairement sa mission.</p><ul><li>Définir les postes, les horaires et les responsabilités</li><li>Transmettre les consignes et procédures de travail</li><li>Mobiliser les moyens humains et matériels adaptés</li></ul></article>
+          <article class="approach-item"><b>04</b><h3>Suivre & améliorer</h3><p>La prestation fait l'objet d'une attention continue afin de vérifier son bon déroulement et de tenir compte de l'évolution de votre environnement.</p><ul><li>Suivre l'exécution des missions et les consignes</li><li>Recueillir vos observations et signaler les incidents</li><li>Proposer des ajustements lorsque la situation l'exige</li></ul></article>
         </div>
       </div>
     </section>
