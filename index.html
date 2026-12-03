@@ -307,6 +307,12 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
 .approach .approach-item li:before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--gold2)}
 @media(max-width:760px){.approach .approach-grid{grid-template-columns:1fr}.approach .approach-item{padding:22px 20px}}
 
+
+/* Aperçu léger de la méthode sur la page d'accueil */
+.approach-teaser .section-head{margin-bottom:25px}
+.approach-teaser-action{display:flex;justify-content:flex-start}
+.approach-teaser-action .btn{padding:15px 23px;border-radius:7px}
+
 </style></head><body>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
@@ -367,17 +373,18 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
     </section>
 
 
-<section class="approach">
-      <div class="container reveal">
-        <div class="section-head"><div class="section-kicker">Notre méthode</div><h2>La sécurité exige méthode, présence et responsabilité.</h2><p>Nous privilégions une démarche structurée afin de proposer des dispositifs cohérents et compréhensibles pour chaque client.</p></div>
-        <div class="approach-grid">
-          <article class="approach-item"><b>01</b><h3>Écouter & comprendre</h3><p>Chaque mission commence par un échange approfondi avec vous afin de cerner précisément votre besoin et vos objectifs.</p><ul><li>Recueillir vos attentes et vos exigences</li><li>Comprendre l'activité et les contraintes du site</li><li>Identifier les horaires, les accès et les zones à surveiller</li></ul></article>
-          <article class="approach-item"><b>02</b><h3>Évaluer les risques</h3><p>Nous examinons l'environnement concerné pour repérer les vulnérabilités et anticiper les situations susceptibles de perturber votre activité.</p><ul><li>Repérer les accès sensibles et les zones exposées</li><li>Analyser les risques liés aux personnes et aux biens</li><li>Hiérarchiser les priorités de prévention</li></ul></article>
-          <article class="approach-item"><b>03</b><h3>Mettre en œuvre</h3><p>Sur la base de cette analyse, nous organisons une réponse adaptée à vos besoins et veillons à ce que chaque intervenant connaisse clairement sa mission.</p><ul><li>Définir les postes, les horaires et les responsabilités</li><li>Transmettre les consignes et procédures de travail</li><li>Mobiliser les moyens humains et matériels adaptés</li></ul></article>
-          <article class="approach-item"><b>04</b><h3>Suivre & améliorer</h3><p>La prestation fait l'objet d'une attention continue afin de vérifier son bon déroulement et de tenir compte de l'évolution de votre environnement.</p><ul><li>Suivre l'exécution des missions et les consignes</li><li>Recueillir vos observations et signaler les incidents</li><li>Proposer des ajustements lorsque la situation l'exige</li></ul></article>
-        </div>
-      </div>
-    </section>
+<section class="approach approach-teaser">
+  <div class="container reveal">
+    <div class="section-head">
+      <div class="section-kicker">Notre méthode</div>
+      <h2>Une démarche structurée pour une sécurité maîtrisée.</h2>
+      <p>De l'écoute de vos besoins au suivi des prestations, découvrez les quatre étapes qui guident chacune de nos interventions.</p>
+    </div>
+    <div class="approach-teaser-action">
+      <a class="btn btn-gold" href="methode.html">Découvrir notre méthode complète <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
 
     <section id="moyens">
       <div class="container resources-grid reveal">
