@@ -295,6 +295,18 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
 .approach-item li:before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
 @media(max-width:700px){.approach-grid{grid-template-columns:1fr}.approach-item{min-height:0;padding:23px 21px}}
 
+
+/* Présentation détaillée et lisible de la démarche en quatre étapes */
+.approach .approach-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.approach .approach-item{border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:25px 26px;background:rgba(255,255,255,.035);min-width:0}
+.approach .approach-item>b{font-size:32px;margin-bottom:14px}
+.approach .approach-item h3{font-size:18px;margin-bottom:10px}
+.approach .approach-item p{font-size:13px;line-height:1.75;margin-bottom:14px}
+.approach .approach-item ul{list-style:none;display:grid;gap:8px;margin:0;padding:0}
+.approach .approach-item li{position:relative;padding-left:17px;color:#d9e1ec;font-size:12px;line-height:1.6}
+.approach .approach-item li:before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--gold2)}
+@media(max-width:760px){.approach .approach-grid{grid-template-columns:1fr}.approach .approach-item{padding:22px 20px}}
+
 </style></head><body>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
