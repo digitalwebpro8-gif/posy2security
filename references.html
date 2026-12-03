@@ -232,6 +232,41 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
   }
   header .nav-links.open a{padding:10px 12px !important}
 }
+
+/* Développement de la page Références : secteurs, engagements et prise de contact */
+.references-page{padding:82px 0 88px;background:#f4f6f9;text-align:left}
+.references-heading{max-width:760px;margin:0 auto 42px;text-align:center}
+.references-heading p{max-width:720px;margin:0 auto;color:var(--muted);font-size:14px;line-height:1.85}
+.reference-sector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.reference-sector{position:relative;min-width:0;padding:30px 30px 27px;background:#fff;border:1px solid #e4e8ef;border-radius:12px;box-shadow:0 12px 30px rgba(16,31,58,.045);transition:transform .25s,border-color .25s,box-shadow .25s}
+.reference-sector:hover{transform:translateY(-4px);border-color:#d8bd7d;box-shadow:0 18px 38px rgba(16,31,58,.09)}
+.reference-sector-number{position:absolute;top:24px;right:27px;color:#c7ced8;font-size:13px;font-weight:800;letter-spacing:1px}
+.reference-sector-icon{width:48px;height:48px;display:grid;place-items:center;margin-bottom:20px;border-radius:11px;background:#f5eddc;color:#9a742f;font-size:25px}
+.reference-sector h3{margin:0 0 10px;color:var(--navy);font-size:19px}
+.reference-sector>p{margin:0 0 18px;color:var(--muted);font-size:13px;line-height:1.8}
+.reference-sector ul{display:grid;gap:9px;list-style:none;margin:0;padding:0}
+.reference-sector li{position:relative;padding-left:18px;color:#344054;font-size:12px;line-height:1.65}
+.reference-sector li:before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.reference-commitments{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:start;margin-top:76px;padding:42px;background:#fff;border:1px solid #e7eaf0;border-radius:14px}
+.reference-commitments-intro h2{font-size:clamp(25px,3vw,34px)}
+.reference-commitments-intro p{color:var(--muted);font-size:13px;line-height:1.85}
+.reference-commitment-list{display:grid;gap:0}
+.reference-commitment{display:flex;gap:18px;padding:17px 0;border-bottom:1px solid #e9edf2}
+.reference-commitment:first-child{padding-top:4px}
+.reference-commitment:last-child{border-bottom:0;padding-bottom:0}
+.reference-commitment>span{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#f5eddc;color:#94702e;font-size:12px;font-weight:800}
+.reference-commitment h3{margin:0 0 5px;color:var(--navy);font-size:15px}
+.reference-commitment p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.references-cta{padding:54px 0;background:linear-gradient(110deg,#101f3a,#19375e);color:#fff}
+.references-cta .container{display:flex;align-items:center;justify-content:space-between;gap:35px}
+.references-cta .section-kicker{color:var(--gold2)}
+.references-cta h2{max-width:650px;margin-bottom:9px;color:#fff;font-size:clamp(25px,3vw,35px)}
+.references-cta p{max-width:650px;color:#cbd5e1;font-size:13px;line-height:1.8}
+.references-cta-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;flex:0 0 auto}
+.references-contact-link{color:#f0d99f;font-size:13px;font-weight:700}
+.references-contact-link:hover{text-decoration:underline}
+@media(max-width:760px){.references-page{padding:58px 0}.reference-sector-grid{grid-template-columns:1fr}.reference-sector{padding:25px 22px}.reference-commitments{grid-template-columns:1fr;gap:25px;margin-top:48px;padding:27px 22px}.references-cta .container{align-items:flex-start;flex-direction:column}.references-cta-actions{gap:16px}}
+
 </style></head><body>
 
   <div class="topbar"><div class="container">
@@ -248,13 +283,65 @@ header .menu-btn{display:none;align-items:center;justify-content:center;width:44
   </div></header>
 <main><div class="page-banner"><div class="container">
 <div class="section-kicker">POSY2SECURITY</div><h1>Références</h1>
-<p>Professionnalisme • Vigilance • Confiance</p></div></div><section class="references" id="references">
-      <div class="container">
-        <div class="section-kicker">Ils nous font confiance</div><h2>Construisons des partenariats durables.</h2>
-        <p style="max-width:650px;margin:0 auto;color:var(--muted);font-size:14px">Nous sommes disponibles pour étudier les besoins des entreprises, administrations, commerces, organisateurs d'événements et particuliers.</p>
-        <div class="reference-band"><span>ENTREPRISES</span><span>INSTITUTIONS</span><span>ÉVÉNEMENTIEL</span><span>PARTICULIERS</span></div>
+<p>Professionnalisme • Vigilance • Confiance</p></div></div><section class="references references-page" id="references">
+  <div class="container">
+    <div class="section-head references-heading">
+      <div class="section-kicker">Des solutions pour chaque environnement</div>
+      <h2>Une expertise adaptée à vos exigences.</h2>
+      <p>Chaque environnement présente des enjeux spécifiques. POSY2SECURITY étudie votre contexte pour proposer une organisation de sécurité cohérente avec vos activités, vos espaces et vos priorités.</p>
+    </div>
+
+    <div class="reference-sector-grid">
+      <article class="reference-sector">
+        <div class="reference-sector-number">01</div>
+        <div class="reference-sector-icon" aria-hidden="true">▦</div>
+        <h3>Entreprises &amp; commerces</h3>
+        <p>Préserver la continuité des activités et contribuer à la protection des collaborateurs, des visiteurs, des locaux et des équipements.</p>
+        <ul><li>Surveillance des locaux et des installations</li><li>Contrôle des accès et gestion des entrées</li><li>Prévention des incidents et remontée d'informations</li></ul>
+      </article>
+      <article class="reference-sector">
+        <div class="reference-sector-number">02</div>
+        <div class="reference-sector-icon" aria-hidden="true">▤</div>
+        <h3>Institutions &amp; administrations</h3>
+        <p>Mettre en place un accueil sécurisé et une présence organisée, dans le respect du fonctionnement et des contraintes du site.</p>
+        <ul><li>Filtrage et orientation des visiteurs</li><li>Surveillance des zones sensibles</li><li>Application des consignes et procédures établies</li></ul>
+      </article>
+      <article class="reference-sector">
+        <div class="reference-sector-number">03</div>
+        <div class="reference-sector-icon" aria-hidden="true">✦</div>
+        <h3>Événements &amp; manifestations</h3>
+        <p>Accompagner les organisateurs dans la préparation et la sécurisation des rassemblements, selon leur configuration et leur fréquentation.</p>
+        <ul><li>Contrôle des accès et gestion des flux</li><li>Surveillance des espaces accueillant le public</li><li>Coordination avec l'organisation de l'événement</li></ul>
+      </article>
+      <article class="reference-sector">
+        <div class="reference-sector-number">04</div>
+        <div class="reference-sector-icon" aria-hidden="true">⌂</div>
+        <h3>Particuliers &amp; résidences</h3>
+        <p>Répondre aux besoins de protection des personnes et des biens avec une solution définie selon le cadre de vie et les attentes exprimées.</p>
+        <ul><li>Surveillance de résidences et propriétés</li><li>Protection et assistance de proximité</li><li>Conseils de prévention adaptés au site</li></ul>
+      </article>
+    </div>
+
+    <div class="reference-commitments">
+      <div class="reference-commitments-intro">
+        <div class="section-kicker">Notre engagement</div>
+        <h2>Une relation construite sur la confiance.</h2>
+        <p>Au-delà de la présence sur le terrain, nous accordons une importance particulière à la préparation, à la communication et au suivi de chaque prestation.</p>
       </div>
-    </section></main>
+      <div class="reference-commitment-list">
+        <div class="reference-commitment"><span>01</span><div><h3>Comprendre votre réalité</h3><p>Prendre en compte vos objectifs, vos contraintes et les particularités de votre environnement.</p></div></div>
+        <div class="reference-commitment"><span>02</span><div><h3>Définir un dispositif clair</h3><p>Préciser les missions, les responsabilités et les consignes avant le démarrage de la prestation.</p></div></div>
+        <div class="reference-commitment"><span>03</span><div><h3>Assurer un suivi attentif</h3><p>Maintenir le dialogue, recueillir vos observations et faire évoluer l'organisation si nécessaire.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="references-cta">
+  <div class="container">
+    <div><div class="section-kicker">Parlons de votre projet</div><h2>Votre environnement mérite une réponse adaptée.</h2><p>Présentez-nous votre besoin : notre équipe pourra étudier avec vous les solutions envisageables.</p></div>
+    <div class="references-cta-actions"><a class="btn btn-gold" href="devis.html">Demander un devis <span aria-hidden="true">→</span></a><a class="references-contact-link" href="contact.html">Nous contacter</a></div>
+  </div>
+</section></main>
 
 <footer><div class="container">
   <div class="footer-main">
